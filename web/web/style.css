@@ -1,0 +1,84 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101713;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 18px 25px;
+    background: #17251e;
+    border-bottom: 2px solid #39ff88;
+}
+
+header h1 {
+    color: #39ff88;
+    font-size: 25px;
+}
+
+header p {
+    color: #b8c9bd;
+    margin-top: 5px;
+}
+
+#campus {
+    padding: 20px;
+}
+
+#campus h2 {
+    color: #39ff88;
+    margin-bottom: 8px;
+}
+
+#campus p {
+    color: #c5d4ca;
+    margin-bottom: 15px;
+}
+
+#scene {
+    width: 100%;
+    height: 75vh;
+    min-height: 450px;
+    background: #263b30;
+    border: 1px solid #39ff88;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+#scene canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+#controls {
+    position: absolute;
+    left: 15px;
+    bottom: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 12px 16px;
+    border-radius: 8px;
+    color: white;
+    font-size: 13px;
+    line-height: 1.8;
+    pointer-events: none;
+}
+
+@media (max-width: 600px) {
+    #scene {
+        height: 65vh;
+        min-height: 350px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+}
